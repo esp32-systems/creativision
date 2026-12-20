@@ -1,0 +1,21 @@
+  -bios <file>     the BIOS (2048 bytes) ; bios.rom if not given, else the one built in
+  -cart <file>     the cartridge (.rom, its type from its size : 4K 6K 8K 10K 12K 16K 18K) ;
+                   cart.rom if not given, else none
+  -fast            run flat out, not at 2MHz
+  -debug           start in the debugger (F10), stopped
+  -canvas <file>   save the VDP's picture at the end (PPM ; with -frames, works headless)
+  -key <key>       hold a CreatiVision key down (tests) : a-z, 0-9, , . / ; : space return
+                   left right shift ctrl minus, or reset (the console's Reset key, once)
+  -press <list>    press keys at given frames (tests) : name@frame+frames,... ; the -key names, and
+                   reset, up, down, west, east (P1's joystick)
+  -random <seed>   press random keys, directions and buttons (tests)
+  -check <file>    write to a file, when -frames stops it, the accesses outside the main
+                   addresses, code run outside RAM / cartridge / BIOS, and PA4/PA5 changes
+                   (documents/mirrors.md)
+  -sound <file>    write the sound to a WAV file, in emulated time (with -headless)
+  -ntsc            NTSC timing (262 lines, 59.92 frames a second), not PAL (313, 50.16)
+  -nostartreset    do not press Reset once the BIOS has run (it is pressed by default, so the
+                   game goes to its start screen, not its demo ; then a key starts it)
+  -frames <n>      stop after n frames
+  -trace <file>    write every instruction's PC and registers (before it) to a file
+  -memdump <file>  write the CPU's 64K to a file when -frames stops it (tests)
