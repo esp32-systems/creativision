@@ -57,8 +57,6 @@ source/runtime/storage/*.bin
 tools/work/
 machine/runtime/storage/
 #
-#       ROM images (commercial and homebrew cartridges, the Exec, GROM and BIOS) : test
-#       material kept beside the code, not in the repository.
+#       MAME's copy of the BIOS (tools/mrom, made from roms/ for the comparisons).
 #
-roms/
 tools/mrom/
