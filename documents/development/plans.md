@@ -67,6 +67,6 @@ A VTech CreatiVision emulator, built the same way as /aux/claude/intv4. Complete
    - Write up the result in opcodes.md, and ask the user before patching anything.
    - 
 15. Specify the enhancements (enhancements.md) and discuss backwards compatibility.
-16. CreatiVision Basic: the keyboard in full, and cassette save/load to files if the specification supports it.
+16. CreatiVision Basic: the keyboard in full. Its cassette isn't wanted (the owner, 25th December 2026).
 17. Test suite: frame hashes and audio hashes for a fixed list of ROMs after N frames. Reference values are taken from MAME runs and checked by eye. The emulator keeps the V9938's own colours, so comparisons with MAME's pictures allow for the palette (compare colour indices, or map MAME's colours to them).
 18. A second SN76489 sound chip
