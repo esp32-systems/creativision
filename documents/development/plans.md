@@ -13,7 +13,7 @@ The owner asked for each system to be brought up to `common/reference.md`, and f
 - [x] The documents, `LICENSE`, `NOTICE`, and GitHub's build
 - [x] 27 cartridges compared with MAME, on the PC
 - [x] Built for the board
-- [ ] Tried on the board, and its speed measured
+- [x] Tried on the board, and its speed measured
 
 ---
 

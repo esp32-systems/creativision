@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 25th December 2026 : version 1.0
+
+- **Version 1.0 is released.**
+
 ## 25th December 2026
 
 - **It is a stock CreatiVision.** The V9938 is a TMS9929A, with 16K, and the 65C02 at top speed is an NMOS 6502 at 2MHz.
