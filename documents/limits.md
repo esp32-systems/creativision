@@ -11,3 +11,7 @@ What isn't emulated, or isn't exactly.
 - **The colours** are a published set for the TMS9929A, not measured.
 - **Two of the 6502's undocumented instructions**, ANE and LXA, give results that aren't the same in every real one. No cartridge uses them.
 - **When it is late**, it doesn't draw every frame.
+
+## Police Jump
+
+It uses an instruction that isn't documented (`development/opcodes.md`). It is a known error (the owner, 25th December 2026).
