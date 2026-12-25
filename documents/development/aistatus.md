@@ -21,6 +21,7 @@ An emulator of VTech's CreatiVision, a stock one, for the Olimex ESP32-P4-PC and
 ## Working rules
 
 - **The board is shared.** Never flash or run on it unless the owner says so for that time. `make compile` is always all right.
+- **Commit at the end of each stage, and push it.** It is https://github.com/esp32-systems/creativision. GitHub builds each push, and makes the releases : `github.md`, which says what to check first.
 - Build for the PC and the board, and run `tests.md`, before each commit.
 - **It is a stock machine**, by the owner's choice (25th December 2026). It had a V9938 and a 65C02 at top speed.
 - `control.py` and the command line are kept in step.
