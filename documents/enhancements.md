@@ -17,3 +17,7 @@ The changes made to the stock CreatiVision, as they are made. The stock machine 
 - Timing : PAL (313 lines, 50.16 frames a second), NTSC (262 lines) as an option. The frame interrupt goes to the CPU's IRQ, as before.
 
 Backwards compatibility : the cartridges use only the TMS9918 modes, which the V9938 runs unchanged. All 27 cartridges give the same pictures as MAME at frame 300, apart from the colours : the V9938's reset palette is close to the TMS9929's, but not the same.
+
+## 2. The CPU is a 65C02 
+
+This replaces the NMOS6502. It is running at top speed. This is about 8-10Mhz, it varies. Note that the ROMs have been checked to verify they do not use any undocument opcode.
