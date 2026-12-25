@@ -3,7 +3,7 @@
 # *******************************************************************************************
 #
 #       Name :      getroms.py
-#       Purpose :   Finds the Intellivision's ROMs in your files.
+#       Purpose :   Finds the CreatiVision's BIOS in your files.
 #       Date :      25th December 2026
 #       Author :    Paul Robson (paul@robsons.org.uk) and claude.ai
 #
