@@ -17,11 +17,11 @@ They are at the bottom of the run's page, under "Actions", and are kept for 90 d
 1. On the PC, look at the picture this leaves. It should say 42, under Basic's heading :
 
 ```
-build/crvision -headless -speed 0 -frames 700 -cart "disks/carts/basic 1983-1.rom" -type 'PRINT 6*7\n' -screenshot 1.ppm
+build/crvision -headless -storage disks -speed 0 -frames 700 -cart "disks/carts/basic 1983-1.rom" -type 'PRINT 6*7\n' -screenshot 1.ppm
 ```
 
 2. Run the tests in `tests.md`. Only what is in `limits.md` may differ.
-3. When GitHub has built it, `python3 source/scripts/flash.py` puts its file on the board, if the owner says that the board can be used. Then the same, with `control.py` : `play`, `type`, `shot`, and `cores` for the speed, which should be 50.16 frames a second.
+3. When GitHub has built it, `python3 source/scripts/flash.py` puts its file on the board, if the owner says that the board can be used. Then the same, with `control.py` : `play`, `type`, `shot`, and `cores` for the speed, which should be all of a real one's.
 
 If all that is right :
 
