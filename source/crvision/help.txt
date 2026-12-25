@@ -1,0 +1,24 @@
+  -cart <file>     the cartridge (.rom : 4K 6K 8K 10K 12K 16K or 18K, wired by its size)
+  -load <file>     the same
+  -bios <file>     another BIOS (2048 bytes), not /roms/crvision/bios.rom
+  -pal, -ntsc      313 lines and 50.16 frames a second, or 262 and 59.92
+  -nostartreset    don't press Reset once the cartridge has started. It is, usually, so a game goes to its
+                   start screen, where a key starts it, and not to its demonstration
+  -type <text>     type it, once the cartridge has started. \n is RETURN
+  -speed <n>       run at n times the speed (1-16) ; 0, or max, is flat out
+  -frames <n>      run for n frames, then close
+  -screenshot <file>   save the display, as a PPM file on the PC, when it closes
+  -dump <file>     save the memory, registers and VRAM when it closes
+For tests :
+  -press <list>    press keys at given frames : name@frame+frames,... The names are a-z, 0-9, , . / ; :
+                   space return left right shift ctrl minus, up down west east (the left joystick), and reset
+  -random <seed>   press keys, directions and buttons at random
+  -trace <file>    write every instruction, with the registers before it
+  -sound <file>    write the sound as a WAV, in the machine's time (it isn't heard)
+  -check <file>    list what depends on how the machine decodes addresses
+The keyboard is the CreatiVision's : the left arrow key is Backspace, the right one Tab. The cursor keys are
+the left joystick, Shift and Ctrl its buttons ; or gamepad 1. The right one : gamepad 2.
+F1 the console's Reset key, Print Screen (or F12) the menu, Scroll Lock the debugger, Ctrl-F12 turbo,
+Ctrl-Escape restart.
+Files are on the storage, or the PC (a name that is a file in the current directory, or a full path).
+Example : crvision -cart "carts/police jump.rom"
