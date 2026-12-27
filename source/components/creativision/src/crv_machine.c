@@ -158,6 +158,9 @@ static bool _RunLine(bool draw) {
  * @return     false if there is no cartridge, so nothing ran.
  */
 bool CRVRunFrame(bool draw) {
+    #ifdef CPU_DEBUGGER
+    DBGNewFrame();
+    #endif
     if (CRVGetCartridge() == NULL) return false;
     const uint64_t start = COMClockMicroseconds();
     PROFILE_START();

@@ -78,6 +78,7 @@ The settings and the cartridge are kept in `crvision.cfg` (in `/crvision` on the
 | F8 | One instruction, or all of a subroutine |
 | F9 | A breakpoint at the top of the disassembly, or none |
 | 0-9 A-F | The disassembly's address ; with Shift or Ctrl, the memory's |
+| Up, Down | The memory, a screenful back or on |
 | Tab | Held, shows the game |
 
 ## Options, on the PC
@@ -95,14 +96,13 @@ The settings and the cartridge are kept in `crvision.cfg` (in `/crvision` on the
 | `-frames <n>`, `-screenshot <file>`, `-dump <file>` | Run for so long, and save the display, or the memory and registers |
 | `-headless`, `-control [port]`, `-debug` | No window ; let `control.py` in ; start in the debugger |
 
-## control.py
+## Controlling it from the PC
 
-`source/scripts/control.py` controls it from the PC : the board over its USB-C port, or with `-r` one on the PC started with `-control`. With no arguments it lists its commands.
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
 
 ```
-python3 source/scripts/control.py roms              put the BIOS on the SD card
-python3 source/scripts/control.py play game.rom     copy a cartridge, and put it in
-python3 source/scripts/control.py hold up+fire 30   hold the joystick and a button for 30 frames
-python3 source/scripts/control.py type 'LIST\n'     type
-python3 source/scripts/control.py shot              save the display, as shot.png
+control.py roms             put the BIOS on the SD card
+control.py try game.rom     copy a cartridge to the SD card, and put it in
+control.py joy up+fire:30   hold the joystick and a button for 30 frames
+control.py shot             save the display, as shot.png
 ```

@@ -75,6 +75,20 @@ static void _Register(int col,int row,const char *name,uint32_t value,int digits
     _Hex(col + strlen(name) + 1,row,value,digits,DBG_DATA,DBG_BACKGROUND);
 }
 
+static uint64_t frameStart = 0;                                                     // The cycle count when this frame began
+
+/**
+ * @brief      The machine calls this when each frame begins.
+ */
+void DBGNewFrame(void) { frameStart = m6502.totalCycles; }
+
+static void _Cycles(int col,int row) {                                              // Since then (a reset can put the count back)
+    char buffer[12];
+    const uint64_t now = m6502.totalCycles;
+    snprintf(buffer,sizeof(buffer),"%u",(unsigned)(now < frameStart ? now : now - frameStart));
+    _Text(col,row,buffer,DBG_DATA,DBG_BACKGROUND);
+}
+
 /**
  * @brief      Fill the grid with the debugger screen.
  */
@@ -109,7 +123,8 @@ void DBGDrawScreen(void) {
     _Register(REGISTERS,5,"PC",m6502.pc,4);
     if (m6502.lines & M6502_LINE_NMI) _Text(REGISTERS + 9,5,"NMI",DBG_HIGHLIGHT,DBG_BACKGROUND);
     if (m6502.lines & M6502_LINE_IRQ) _Text(REGISTERS + 13,5,"IRQ",DBG_HIGHLIGHT,DBG_BACKGROUND);
-    _Register(REGISTERS,7,"CY",(uint32_t)m6502.totalCycles,8);
+    _Text(REGISTERS,7,"CY",DBG_ADDRESS,DBG_BACKGROUND);
+    _Cycles(REGISTERS + 3,7);
     _Text(REGISTERS,8,"BP",DBG_ADDRESS,DBG_BACKGROUND);                              // The breakpoint, if there is one.
     if (dbg.breakpoint >= 0) _Hex(REGISTERS + 3,8,dbg.breakpoint,4,DBG_DATA,DBG_BACKGROUND);
     else _Text(REGISTERS + 3,8,"----",DBG_DATA,DBG_BACKGROUND);
