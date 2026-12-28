@@ -16,6 +16,8 @@
 #       keytest     Shows the rows of keys (try it by hand too). Four keys are pressed, one on each row.
 #       psgtest     Plays a step every 0.375s : the pitches should be MAME's, and the volume steps 2dB.
 #
+#       vdptest     Writes a video register between an address and its data, then shows two characters with Graphics II's masks.
+#
 #       Their .rom files are made by ca65 and ld65 (cc65) : ca65 <name>.s -o x.o ; ld65 -t none x.o -o <name>.rom
 #       The exit status is the number that failed.
 #
@@ -53,6 +55,13 @@ def Check(d):
     Run(d,"checktest","-frames","60","-check",d + "/c")
     return open(d + "/c").read() == ODD
 
+def Video(d):                                                                   # The first character is ink, and the next paper
+    Run(d,"vdptest","-frames","60","-dump",d + "/m","-screenshot",d + "/p")
+    row = open(d + "/p","rb").read().split(b"\n",3)[3][(24 * 3 + 10) * 1280 * 3:][:1280 * 3]
+    seen = [ row[x * 3:x * 3 + 3] for x in range(1280) ]
+    red,blue = [ [ n for n,c in enumerate(seen) if c[a] > c[b] + 50 ] for a,b in ((0,2),(2,0)) ]
+    return open(d + "/m","rb").read()[0x300:0x302] == b"\x99\0" and red != [] and blue != [] and red[0] < blue[0]
+
 def Keys(d):                                                                    # The rows are in $10-$13
     Run(d,"keytest","-frames","200","-press","up@100+200,a@100+200,space@100+200,return@100+200","-dump",d + "/k")
     return open(d + "/k","rb").read()[0x10:0x14] == bytes([0x08,0x11,0x0C,0x09])
@@ -73,7 +82,7 @@ def Sound(d):
     return good and all(abs(20 * np.log10(a / b) - 4) < 0.3 for a,b in zip(levels,levels[1:]))
 
 failed = 0
-for name,test in (("bustest",Bus),("checktest",Check),("keytest",Keys),("psgtest",Sound)):
+for name,test in (("bustest",Bus),("checktest",Check),("keytest",Keys),("psgtest",Sound),("vdptest",Video)):
     with tempfile.TemporaryDirectory(prefix = "crvcarts") as folder: good = test(folder)
     failed += not good
     print("{0:<10} {1}".format(name,"passed" if good else "FAILED"))

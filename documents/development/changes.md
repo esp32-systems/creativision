@@ -2,6 +2,11 @@
 
 Newest first.
 
+## Not released yet
+
+- **Writing one of the video chip's registers moves its memory address too**, as the real one has one place for both.
+- **In the bitmap mode, the video chip's register 3 masks the patterns as well as the colours**, as in the real one.
+
 ## 28th December 2026 : version 1.2
 
 - **Shift-Pause goes to the launcher's menu**, and so does Ctrl-Alt-AltGr with Shift, on a board that has the launcher.
