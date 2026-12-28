@@ -8,7 +8,7 @@ The CreatiVision needs its own BIOS. It isn't in the repository, or built in.
 
 - If it is missing, the display says so, and it starts by itself when it is there.
 - Or send it from the PC to a board that is running, even one that is waiting for it : `python3 source/scripts/control.py roms`.
-- **On the PC** the "SD card" is the `-storage` directory, so it is `roms/creativision/` in that. If it isn't there, `build/roms/creativision/`, beside the program, is looked in. That is where `getroms.py` puts it.
+- **On the PC** the "SD card" is the `-storage` directory, so it is `creativision/system/` in that. If it isn't there, `build/roms/creativision/`, beside the program, is looked in. That is where `getroms.py` puts it.
 
 ## What it is
 
