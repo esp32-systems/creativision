@@ -13,7 +13,7 @@
 #       python3 getroms.py <directory or .zip> [...]
 #
 #       The BIOS is looked for in what you have, and in zip files, by its SHA-1, whatever it is called. It is put in
-#       build/roms/creativision with its right name, where the PC's emulator looks as well as in /roms/creativision on its
+#       build/roms/creativision with its right name, where the PC's emulator looks as well as in /creativision/system on its
 #       storage. "control.py roms" sends it from there to the SD card. Nothing is downloaded : it is VTech's. See
 #       documents/roms.md. The CreatiVision's is used if the FunVision's is there too.
 #
