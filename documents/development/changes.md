@@ -2,7 +2,7 @@
 
 Newest first.
 
-## Not released yet
+## 28th December 2026 : version 1.3
 
 - **On the SD card, everything is in `/creativision`** : the ROMs in `/creativision/system`, which were in `/roms`. It was `/crvision` for the rest. Move yours, or it won't find them.
 - **Writing one of the video chip's registers moves its memory address too**, as the real one has one place for both.
