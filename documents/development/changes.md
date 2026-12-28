@@ -5,6 +5,7 @@ Newest first.
 ## 28th December 2026 : version 1.3
 
 - **On the SD card, everything is in `/creativision`** : the ROMs in `/creativision/system`, which were in `/roms`. It was `/crvision` for the rest. Move yours, or it won't find them.
+- **The menu's lists start in `/creativision`**, if it is there and nothing has been chosen yet, and not at the top of the card. Cartridges are looked for there, not in `/carts`.
 - **Writing one of the video chip's registers moves its memory address too**, as the real one has one place for both.
 - **In the bitmap mode, the video chip's register 3 masks the patterns as well as the colours**, as in the real one.
 

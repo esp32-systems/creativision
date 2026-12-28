@@ -16,7 +16,7 @@ The ROMs have to be found first : see `roms.md`.
 
 ## Starting
 
-It starts with the cartridge that was in last time. If there is none, it shows the list of them. They are looked for in `/carts` on the SD card, in any folders you like. A `.rom` file's size says how it is wired : `components/creativision.md`.
+It starts with the cartridge that was in last time. If there is none, it shows the list of them. They are looked for in `/creativision` on the SD card (`carts` in the PC's storage), in any folders you like. A `.rom` file's size says how it is wired : `components/creativision.md`.
 
 From power on, a CreatiVision's games play a demonstration, and take no notice of the controls. Pressing Reset takes them to their start screen. **The emulator presses it once by itself**, a second after a cartridge starts. Then :
 
