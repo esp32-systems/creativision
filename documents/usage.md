@@ -65,7 +65,7 @@ The game stops while it is open. Up and down move, Return chooses, and left and 
 | Games start at | The start screen, or the demonstration. Changing it restarts |
 | Speed | Normal, 2, 4 or 8 times, or turbo |
 
-The settings and the cartridge are kept in `crvision.cfg` (in `/crvision` on the board's SD card).
+The settings and the cartridge are kept in `crvision.cfg` (in `/creativision` on the board's SD card).
 
 ## The debugger
 

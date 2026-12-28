@@ -24,7 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-BIOS = os.path.join(ROOT,"build/roms/crvision/bios.rom")
+BIOS = os.path.join(ROOT,"build/roms/creativision/bios.rom")
 
 def Read(data):                                                                 # A PPM -> a colour number for each pixel
     _,size,_,pixels = data.split(b"\n",3)
@@ -34,7 +34,7 @@ def Read(data):                                                                 
 
 def Compare(frames,cartridge):
     with tempfile.TemporaryDirectory(prefix = "crvmame") as d:
-        os.makedirs(d + "/roms/crvision");shutil.copy(BIOS,d + "/roms/crvision/crvision.u20");shutil.copy(cartridge,d + "/cart.rom")
+        os.makedirs(d + "/roms/creativision");shutil.copy(BIOS,d + "/roms/creativision/crvision.u20");shutil.copy(cartridge,d + "/cart.rom")
         subprocess.run(["mame","crvision","-rompath","roms","-cart","cart.rom","-sound","none","-nothrottle","-video","soft","-snapshot_directory","snap",
                         "-autoboot_script",os.path.join(HERE,"../traces/snap.lua"),"-skip_gameinfo","-noplugins"],cwd = d,timeout = 100,
                         capture_output = True,env = dict(os.environ,FRAMES = str(frames),SDL_VIDEODRIVER = "dummy"))

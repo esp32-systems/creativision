@@ -13,13 +13,13 @@
 #       python3 getroms.py <directory or .zip> [...]
 #
 #       The BIOS is looked for in what you have, and in zip files, by its SHA-1, whatever it is called. It is put in
-#       build/roms/crvision with its right name, where the PC's emulator looks as well as in /roms/crvision on its
+#       build/roms/creativision with its right name, where the PC's emulator looks as well as in /roms/creativision on its
 #       storage. "control.py roms" sends it from there to the SD card. Nothing is downloaded : it is VTech's. See
 #       documents/roms.md. The CreatiVision's is used if the FunVision's is there too.
 #
 import hashlib,os,sys,zipfile
 
-TARGET = os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../build/roms/crvision")
+TARGET = os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../build/roms/creativision")
 ROMS = [ (2048,"5ac620c529e4965efb5560fe824854a44c983757","CreatiVision"),(2048,"c280b20c8074ba9abb4be4338b538361dfae517f","FunVision") ]
 
 def Files(source):                                                              # (where, size, a function to read it) of each

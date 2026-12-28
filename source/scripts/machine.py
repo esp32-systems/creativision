@@ -20,7 +20,7 @@ from control import *
 
 NAME = "the CreatiVision"
 GREETING = "CRVCONTROL"
-ROMS = "crvision"
+ROMS = "creativision"
 HAS = "try sound regs type joy menu"
 PARTS = [("machine","the 6502, the video chip and the sound chip"),("video","drawing the lines that have changed"),
          ("control","control.py's commands"),

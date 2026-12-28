@@ -19,12 +19,12 @@
 
 T=$(cd "$(dirname "$0")" && pwd);R=$(cd "$T/../../.." && pwd);W=$R/build/traces
 export T R W FRAMES=$1;shift
-mkdir -p "$W/roms/crvision" && cp "$R/build/roms/crvision/bios.rom" "$W/roms/crvision/crvision.u20" || exit 1
+mkdir -p "$W/roms/creativision" && cp "$R/build/roms/creativision/bios.rom" "$W/roms/creativision/crvision.u20" || exit 1
 one() {
     n=$(basename "$1" .rom);D="$W/$n";mkdir -p "$D";cp "$1" "$D/cart.rom";cd "$D" || return
     timeout 100 mame crvision -rompath "$W/roms" -cart cart.rom -video none -sound none -nothrottle -debug -debugger none \
         -autoboot_script "$T/trace.lua" -skip_gameinfo -noplugins >mame.log 2>&1
-    timeout 100 "$R/build/crvision" -storage "$D" -headless -nostartreset -speed 0 -frames $FRAMES -bios "$R/build/roms/crvision/bios.rom" \
+    timeout 100 "$R/build/crvision" -storage "$D" -headless -nostartreset -speed 0 -frames $FRAMES -bios "$R/build/roms/creativision/bios.rom" \
         -cart cart.rom -trace ours.txt >ours.log 2>&1
     python3 -I "$T/cmptrace.py" ours.txt mtrace.txt >result.txt
     echo "$n : $(tail -1 result.txt)$(grep -q difference result.txt && echo ", then$(tail -3 result.txt | head -1 | sed 's/.*P=..//')")"

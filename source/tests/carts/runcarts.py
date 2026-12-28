@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 
 def Run(folder,name,*options):
-    subprocess.run([os.path.join(ROOT,"build/crvision"),"-storage",folder,"-bios",os.path.join(ROOT,"build/roms/crvision/bios.rom"),"-headless","-speed","0",
+    subprocess.run([os.path.join(ROOT,"build/crvision"),"-storage",folder,"-bios",os.path.join(ROOT,"build/roms/creativision/bios.rom"),"-headless","-speed","0",
                     "-nostartreset","-cart",os.path.join(HERE,name + ".rom"),*options],check = True,capture_output = True,timeout = 60)
 
 def Bus(d):

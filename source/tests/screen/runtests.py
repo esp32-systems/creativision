@@ -36,7 +36,7 @@ def Find():                                                                     
 def RunOne(emulator,cartridge):                                                 # -> the two SHA-1s
     with tempfile.TemporaryDirectory(prefix = "crvtests") as storage:
         picture,memory = os.path.join(storage,"picture"),os.path.join(storage,"memory")
-        subprocess.run([emulator,"-headless","-storage",storage,"-bios",os.path.join(ROOT,"build/roms/crvision/bios.rom"),"-cart",cartridge,"-speed","0","-frames","1500","-random","1",
+        subprocess.run([emulator,"-headless","-storage",storage,"-bios",os.path.join(ROOT,"build/roms/creativision/bios.rom"),"-cart",cartridge,"-speed","0","-frames","1500","-random","1",
                         "-screenshot",picture,"-dump",memory],check = True,capture_output = True,timeout = 100)
         return [hashlib.sha1(open(f,"rb").read()).hexdigest() for f in (memory,picture)]
 

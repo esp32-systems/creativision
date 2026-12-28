@@ -11,7 +11,7 @@
 //
 //      Runs a cartridge (.rom) in real time, 50.16 frames a second (or NTSC, 59.92). Scroll Lock stops it, in the
 //      debugger (the runtime's -debug starts it stopped), and Print Screen opens the menu. Its BIOS is read from
-//      /roms/crvision on the storage first. With no cartridge, it starts with the list of them.
+//      /roms/creativision on the storage first. With no cartridge, it starts with the list of them.
 //
 //      In the runtime, these options can be given too (help.txt) :
 //
@@ -95,7 +95,7 @@ static bool _LoadROMs(void) {
         return false;
     }
     CTLSetWaiting(true);
-    if (!ROMLoad("crvision",romFiles,CTLUpdate)) return false;
+    if (!ROMLoad("creativision",romFiles,CTLUpdate)) return false;
     CTLSetWaiting(false);
     CRVSetBIOS(romFiles[0].data);
     ROMFree(&romFiles[0]);
