@@ -2,16 +2,14 @@
 
 Newest first.
 
-## Since version 1.3
+## 29th December 2026 : version 1.3
 
+- **On the SD card, the ROMs go in `/systems/roms/creativision`**, which were in `/roms`. **Everything else is in `/creativision`**, which was `/crvision`. Move yours, or it won't find them.
 - **A quick tap of Scroll Lock always stops it for the debugger**, and quick taps of the debugger's own keys work too. One that was let go before the debugger looked was missed.
-
-## 28th December 2026 : version 1.3
-
-- **On the SD card, everything is in `/creativision`** : the ROMs in `/creativision/system`, which were in `/roms`. It was `/crvision` for the rest. Move yours, or it won't find them.
 - **The menu's lists start in `/creativision`**, if it is there and nothing has been chosen yet, and not at the top of the card. Cartridges are looked for there, not in `/carts`.
 - **Writing one of the video chip's registers moves its memory address too**, as the real one has one place for both.
 - **In the bitmap mode, the video chip's register 3 masks the patterns as well as the colours**, as in the real one.
+- **The lists of files show everything.** What can't be used here is grey, after the rest.
 
 ## 28th December 2026 : version 1.2
 

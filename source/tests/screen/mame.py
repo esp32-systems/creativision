@@ -34,7 +34,7 @@ def Read(data):                                                                 
 
 def Compare(frames,cartridge):
     with tempfile.TemporaryDirectory(prefix = "crvmame") as d:
-        os.makedirs(d + "/creativision/system");shutil.copy(BIOS,d + "/creativision/system/crvision.u20");shutil.copy(cartridge,d + "/cart.rom")
+        os.makedirs(d + "/systems/roms/creativision");shutil.copy(BIOS,d + "/systems/roms/creativision/crvision.u20");shutil.copy(cartridge,d + "/cart.rom")
         subprocess.run(["mame","crvision","-rompath","roms","-cart","cart.rom","-sound","none","-nothrottle","-video","soft","-snapshot_directory","snap",
                         "-autoboot_script",os.path.join(HERE,"../traces/snap.lua"),"-skip_gameinfo","-noplugins"],cwd = d,timeout = 100,
                         capture_output = True,env = dict(os.environ,FRAMES = str(frames),SDL_VIDEODRIVER = "dummy"))

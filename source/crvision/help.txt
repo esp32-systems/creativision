@@ -1,6 +1,6 @@
   -cart <file>     the cartridge (.rom : 4K 6K 8K 10K 12K 16K or 18K, wired by its size)
   -load <file>     the same
-  -bios <file>     another BIOS (2048 bytes), not /creativision/system/bios.rom
+  -bios <file>     another BIOS (2048 bytes), not /systems/roms/creativision/bios.rom
   -pal, -ntsc      313 lines and 50.16 frames a second, or 262 and 59.92
   -nostartreset    don't press Reset once the cartridge has started. It is, usually, so a game goes to its
                    start screen, where a key starts it, and not to its demonstration
