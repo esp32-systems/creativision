@@ -30,7 +30,7 @@ Soccer and Chopper Rescue show nothing after a Reset, on a real one too, as far 
 | Key | Does |
 | --- | --- |
 | F1 | The console's Reset key |
-| Print Screen, or F12 | The menu |
+| Print Screen | The menu |
 | Scroll Lock | The debugger |
 | Ctrl-Escape | Turn it off and on |
 | Ctrl-F12 | As fast as it will go, on or off |
