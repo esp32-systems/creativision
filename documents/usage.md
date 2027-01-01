@@ -41,6 +41,8 @@ It has two, each with a joystick, two buttons and half of the keyboard. Some key
 
 | CreatiVision | PC |
 | --- | --- |
+| `<file>` | Start this file, from anywhere on the PC. It can be before or after the options |
+| `-start <file>` | Start one that is on the storage |
 | A-Z, 0-9 `,` `.` `/` `;` Return, Space | The same |
 | `:` | `'` |
 | Left arrow, right arrow | Backspace, Tab |
