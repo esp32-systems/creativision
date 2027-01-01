@@ -13,7 +13,7 @@ An emulator of VTech's CreatiVision, a stock one, for the Olimex ESP32-P4-PC and
 | | |
 | --- | --- |
 | `source/crvision` | The application : options, menu, settings |
-| `source/components/cpu6502`, `tms9918`, `sn76489`, `pia6821` | The chips |
+| `source/shared/parts/6502-simple`, `tms9918`, `sn76489`, `pia6821` | The chips |
 | `source/components/creativision` | The machine : its map, cartridges, controls and display |
 | The other components | The X16's |
 | `source/tests` | `tests.md` |

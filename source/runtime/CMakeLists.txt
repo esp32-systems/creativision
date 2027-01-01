@@ -65,8 +65,8 @@ if (NOT EXISTS ${SHARED_DIR}/common)
 endif()
 
 include_directories(${LIBDIR}/include)
-foreach(part common display usb hid keyboard sound storage roms cpu6502 tms9918 sn76489 pia6821 creativision network control)
-    if (EXISTS ${LIBDIR}/${part})
+foreach(part common display usb hid keyboard sound storage roms 6502-simple tms9918 sn76489 pia6821 creativision network control)
+    if (EXISTS ${LIBDIR}/${part}/src)
         include_directories(${LIBDIR}/${part}/include)
     elseif (EXISTS ${SHARED_DIR}/${part})
         include_directories(${SHARED_DIR}/${part}/include)
@@ -122,8 +122,8 @@ file(GLOB_RECURSE SHARED_LIB
     "${SHARED_DIR}/keyboard/src/*.c"
     "${SHARED_DIR}/hid/src/*.c"
     "${SHARED_DIR}/roms/src/*.c"
-    "${LIBDIR}/cpu6502/src/*.c"
-    "${LIBDIR}/tms9918/src/*.c"
+    "${PARTS_DIR}/6502-simple/src/*.c"
+    "${PARTS_DIR}/tms9918/src/*.c"
     "${LIBDIR}/sn76489/src/*.c"
     "${LIBDIR}/pia6821/src/*.c"
     "${LIBDIR}/creativision/src/*.c"
