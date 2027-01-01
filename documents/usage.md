@@ -30,7 +30,7 @@ Soccer and Chopper Rescue show nothing after a Reset, on a real one too, as far 
 | Key | Does |
 | --- | --- |
 | F1 | The console's Reset key |
-| Print Screen | The menu |
+| Ctrl-F11 | The menu |
 | Scroll Lock | The debugger |
 | Ctrl-Escape | Turn it off and on |
 | Ctrl-F12 | As fast as it will go, on or off |
@@ -56,7 +56,7 @@ On a gamepad, A and X are button 1, and B and Y are button 2.
 
 ## The menu
 
-The game stops while it is open. Up and down move, Return chooses, and left and right change a setting. Escape or Print Screen closes it. Gamepad 1 works it too.
+The game stops while it is open. Up and down move, Return chooses, and left and right change a setting. Escape or Ctrl-F11 closes it. Gamepad 1 works it too.
 
 | Item | |
 | --- | --- |
@@ -100,7 +100,7 @@ The settings and the cartridge are kept in `crvision.cfg` (in `/software/creativ
 
 ## Controlling it from the PC
 
-`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. In the Windows and Linux downloads it is beside the emulator, as `control.py`, and needs Python 3. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
 
 ```
 control.py roms             put the BIOS on the SD card

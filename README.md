@@ -8,7 +8,7 @@ This is an emulator for the VTech CreatiVision, of 1981, which was also the Dick
 | :-: | --- |
 | **The machine** | A stock one : a 6502 at 2MHz, 1K of RAM, a TMS9929A with 16K, and an SN76489A. PAL, or NTSC. |
 | **Cartridges** | `.rom`, of 4K to 18K, from the SD card. |
-| **The menu (Print Screen)** | The cartridge, the Reset key, PAL or NTSC, and the speed. |
+| **The menu (Ctrl-F11)** | The cartridge, the Reset key, PAL or NTSC, and the speed. |
 | **The debugger (Scroll Lock)** | The registers, code disassembled, and memory. Step, step over, run to a breakpoint, reset. |
 
 ```
