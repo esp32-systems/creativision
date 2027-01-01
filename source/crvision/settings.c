@@ -24,7 +24,7 @@
 #ifdef RUNTIME
 #define FILE_NAME       "/crvision.cfg"
 #else
-#define FILE_NAME       "/creativision/crvision.cfg"                                            // The rest of the card is for other things.
+#define FILE_NAME       "/software/creativision/crvision.cfg"                       // The rest of the card is for other things.
 #endif
 #define FILE_SIZE       (512)                                                       // The most that is read
 
@@ -77,7 +77,7 @@ bool SETSave(void) {
     for (int i = 0;i < SETTINGS;i++) size += snprintf(data + size,sizeof(data) - size,"%s %d\n",settings[i].name,settings[i].get());
     if (CRVGetCartridge() != NULL) size += snprintf(data + size,sizeof(data) - size,"cart %s\n",CRVGetCartridge());
     #ifndef RUNTIME
-    if (STGIsAvailable()) FSCreateDirectory("/creativision");
+    if (STGIsAvailable()) FSCreateDirectory("/software"),FSCreateDirectory("/software/creativision");
     #endif
     int32_t h = STGIsAvailable() ? FSOpenMode(FILE_NAME,FSMODE_WRITE | FSMODE_CREATE) : -1;
     if (h < 0) return false;

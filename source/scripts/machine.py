@@ -28,7 +28,7 @@ PARTS = [("machine","the 6502, the video chip and the sound chip"),("video","dra
 REGISTERS = ["A","X","Y","S","P","PC"]
 FLAGS = ("P","NV-BDIZC")
 PLAYERS = {}
-START_DIRECTORY = "/creativision"
+START_DIRECTORY = "/software/creativision"
 TYPING = None
 
 STICK = { "up":(3,),"down":(1,),"left":(5,),"right":(2,),"upleft":(3,4),"upright":(2,6),"downleft":(5,6),"downright":(0,1) }

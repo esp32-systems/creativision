@@ -91,7 +91,7 @@ static bool drawBox = true;                                                     
 #ifdef RUNTIME
 #define CARTRIDGES      "/carts"
 #else
-#define CARTRIDGES      "/creativision"
+#define CARTRIDGES      "/software/creativision"
 #endif
 
 /**
@@ -99,7 +99,7 @@ static bool drawBox = true;                                                     
  */
 static void _StartAtHome(void) {
     FSOBJECTINFO info;
-    if (strcmp(directory,"/") == 0 && FSStatus("/creativision",&info) >= 0 && info.isDirectory) strcpy(directory,"/creativision");
+    if (strcmp(directory,"/") == 0 && FSStatus("/software/creativision",&info) >= 0 && info.isDirectory) strcpy(directory,"/software/creativision");
 }
 
 // *******************************************************************************************
